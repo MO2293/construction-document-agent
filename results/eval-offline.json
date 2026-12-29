@@ -1,0 +1,360 @@
+{
+  "mode": "offline baseline",
+  "summary": {
+    "answer_accuracy": {
+      "correct": 13,
+      "total": 20,
+      "percent": 65.0
+    },
+    "citation_accuracy": {
+      "correct": 18,
+      "total": 18,
+      "percent": 100.0
+    },
+    "retrieval_hit_at_5": {
+      "correct": 16,
+      "total": 16,
+      "percent": 100.0
+    }
+  },
+  "results": [
+    {
+      "id": "q01",
+      "question": "What 28-day compressive strength is specified for suspended slabs?",
+      "answer": "Specified 28-day compressive strengths are: [SPEC-033000] Mix designs shall show cement content, supplementary cementing materials, water-cement ratio, aggregate gradation, admixtures and the 28-day compressive strength test history of the plant. [SPEC-033000]",
+      "sources": [
+        "SPEC-033000"
+      ],
+      "tools_used": [
+        "search_documents"
+      ],
+      "retrieval_hit": true,
+      "seconds": 0.0,
+      "answer_correct": false,
+      "missing_facts": [
+        "35 mpa"
+      ],
+      "citations_correct": true
+    },
+    {
+      "id": "q02",
+      "question": "How often does the testing agency take concrete cylinders?",
+      "answer": "The Owner's testing agency will take one set of three cylinders for each 50 cubic metres of each class of concrete, and not less than one set for each day of placement. [SPEC-033000] One cylinder will be tested at 7 days and two at 28 days. [SPEC-033000]",
+      "sources": [
+        "SPEC-033000"
+      ],
+      "tools_used": [
+        "search_documents"
+      ],
+      "retrieval_hit": true,
+      "seconds": 0.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citations_correct": true
+    },
+    {
+      "id": "q03",
+      "question": "Which RFIs are still open?",
+      "answer": "3 RFIs with status 'open':\n[RFI-004] Insulation thickness at parapet | status: open, ball in court: Arden Vale Architects, date issued: 2026-12-02, date due: 2027-01-09\n[RFI-005] Hardware set conflict at Door 214 | status: open, ball in court: Arden Vale Architects, date issued: 2026-12-09, date due: 2026-12-23\n[RFI-006] Beam and supply duct conflict at grid B/2-3, Level 2 | status: open, ball in court: Kestrel Structural Engineering, date issued: 2026-12-11, date due: 2026-12-30",
+      "sources": [
+        "RFI-004",
+        "RFI-005",
+        "RFI-006"
+      ],
+      "tools_used": [
+        "list_rfis"
+      ],
+      "retrieval_hit": null,
+      "seconds": 0.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citations_correct": true
+    },
+    {
+      "id": "q04",
+      "question": "Who has the ball in court on the beam and duct conflict at grid B/2-3?",
+      "answer": "The W310x39 beam between grids B/2 and B/3 on drawing S-202 has its underside at 3,650 mm above Level 2. [RFI-006] The 900 mm by 400 mm supply duct on drawing M-202 runs below this beam with its top at 3,700 mm, which is a 50 mm clash. [RFI-006]",
+      "sources": [
+        "RFI-006"
+      ],
+      "tools_used": [
+        "search_documents"
+      ],
+      "retrieval_hit": true,
+      "seconds": 0.0,
+      "answer_correct": false,
+      "missing_facts": [
+        "kestrel"
+      ],
+      "citations_correct": true
+    },
+    {
+      "id": "q05",
+      "question": "What size is embed plate EP-2 at the entrance canopy?",
+      "answer": "Detail 7 on drawing S-305 shows an embed plate EP-2 where the entrance canopy beams connect to the concrete wall, but the plate size, thickness and anchors are not dimensioned. [RFI-003] Kestrel Structural Engineering: Embed plate EP-2 shall be 400 mm by 300 mm by 16 mm thick, Grade 300W, with four 19 mm diameter headed studs, 150 mm long, at 250 mm by 150 mm spacing. [RFI-003]",
+      "sources": [
+        "RFI-003"
+      ],
+      "tools_used": [
+        "search_documents"
+      ],
+      "retrieval_hit": true,
+      "seconds": 0.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citations_correct": true
+    },
+    {
+      "id": "q06",
+      "question": "What is the status of the Level 2 structural steel shop drawing submittal?",
+      "answer": "The structural steel shop drawings for Level 2 cannot be finalized until this is resolved. [RFI-006] Shop drawings E-201 to E-214 for Level 2 floor framing, including beam and girder layouts, connection details and the camber schedule. [SUB-051200-01]",
+      "sources": [
+        "RFI-006",
+        "SUB-051200-01"
+      ],
+      "tools_used": [
+        "search_documents"
+      ],
+      "retrieval_hit": true,
+      "seconds": 0.0,
+      "answer_correct": false,
+      "missing_facts": [
+        "revise and resubmit"
+      ],
+      "citations_correct": true
+    },
+    {
+      "id": "q07",
+      "question": "Why were the Level 2 steel shop drawings returned?",
+      "answer": "The Level 2 steel shop drawings were returned revise and resubmit on 2026-12-12. [MIN-OAC-12] Shop drawings E-201 to E-214 for Level 2 floor framing, including beam and girder layouts, connection details and the camber schedule. [SUB-051200-01]",
+      "sources": [
+        "MIN-OAC-12",
+        "SUB-051200-01"
+      ],
+      "tools_used": [
+        "search_documents"
+      ],
+      "retrieval_hit": true,
+      "seconds": 0.0,
+      "answer_correct": false,
+      "missing_facts": [
+        "seal",
+        "b/3"
+      ],
+      "citations_correct": true
+    },
+    {
+      "id": "q08",
+      "question": "What air content did the mix design review require for the exterior flatwork mix?",
+      "answer": "Exterior flatwork mix (C-2 exposure): increase the target air content to 6 percent, within the specified range of 5 to 8 percent, to account for loss during pumping. [SUB-033000-01] Mix designs for five concrete classes: 25 MPa footings, 30 MPa foundation walls, 32 MPa interior slabs-on-grade, 35 MPa suspended slabs, and 32 MPa exterior flatwork with air entrainment. [SUB-033000-01]",
+      "sources": [
+        "SUB-033000-01"
+      ],
+      "tools_used": [
+        "search_documents"
+      ],
+      "retrieval_hit": true,
+      "seconds": 0.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citations_correct": true
+    },
+    {
+      "id": "q09",
+      "question": "What concrete was approved for the elevator pit walls?",
+      "answer": "Specification Section 03 30 00 does not list a concrete class for the elevator pit walls and slab. [RFI-002] Kestrel Structural Engineering: Use 32 MPa concrete, exposure class S-3, for the elevator pit walls and pit slab. [RFI-002]",
+      "sources": [
+        "RFI-002"
+      ],
+      "tools_used": [
+        "search_documents"
+      ],
+      "retrieval_hit": true,
+      "seconds": 0.0,
+      "answer_correct": false,
+      "missing_facts": [
+        "waterproofing admixture"
+      ],
+      "citations_correct": true
+    },
+    {
+      "id": "q10",
+      "question": "What is the minimum RSI value for the exterior wall insulation?",
+      "answer": "Submit product data showing thermal resistance (RSI value), fire performance and compliance with the referenced standards for each insulation product. [SPEC-072100] The product meets the minimum RSI 2.8 and the non-combustibility requirement of Section 07 21 00, clause 2.2. [SUB-072100-01]",
+      "sources": [
+        "SPEC-072100",
+        "SUB-072100-01"
+      ],
+      "tools_used": [
+        "search_documents"
+      ],
+      "retrieval_hit": true,
+      "seconds": 0.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citations_correct": true
+    },
+    {
+      "id": "q11",
+      "question": "Can insulated blankets be used instead of a heated enclosure for the Level 1 slab, and at what temperature does that stop being allowed?",
+      "answer": "Please confirm whether insulated curing blankets can be used in place of a heated enclosure for this pour. [RFI-007] Arden Vale Architects and Kestrel Structural Engineering: Insulated curing blankets are accepted in place of a heated enclosure for the Level 1 slab-on-grade only, on these conditions: the forecast ambient temperature is not lower than minus 5 degrees C for the 3 days after placement; the subgrade is thawed and heated before placement; blankets have a minimum RSI 0.9; and the contractor records slab temperatures every 12 hours for 3 days. [RFI-007]",
+      "sources": [
+        "RFI-007"
+      ],
+      "tools_used": [
+        "search_documents"
+      ],
+      "retrieval_hit": true,
+      "seconds": 0.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citations_correct": true
+    },
+    {
+      "id": "q12",
+      "question": "What finish is specified for the door hardware?",
+      "answer": "All hardware shall be finish 626 (satin chrome) unless noted otherwise. [SPEC-087100] This section covers finish hardware for hollow metal and wood doors, including hinges, locksets, exit devices, closers, stops and electrified hardware. [SPEC-087100]",
+      "sources": [
+        "SPEC-087100"
+      ],
+      "tools_used": [
+        "search_documents"
+      ],
+      "retrieval_hit": true,
+      "seconds": 0.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citations_correct": true
+    },
+    {
+      "id": "q13",
+      "question": "How many hinges does a door over 2290 mm high need?",
+      "answer": "Provide 3 hinges per leaf for doors up to 2290 mm high and 4 hinges per leaf for doors over 2290 mm high. [SPEC-087100] Full mortise ball bearing hinges, 114 mm by 114 mm (4.5 inch), ANSI/BHMA A156.1 Grade 1. [SPEC-087100]",
+      "sources": [
+        "SPEC-087100"
+      ],
+      "tools_used": [
+        "search_documents"
+      ],
+      "retrieval_hit": true,
+      "seconds": 0.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citations_correct": true
+    },
+    {
+      "id": "q14",
+      "question": "Which submittals are still under review?",
+      "answer": "1 submittals with status 'under review':\n[SUB-087100-01] Door hardware schedule and product data | status: under review, reviewer: Arden Vale Architects, date submitted: 2026-12-15, date due: 2027-01-12",
+      "sources": [
+        "SUB-087100-01"
+      ],
+      "tools_used": [
+        "list_submittals"
+      ],
+      "retrieval_hit": null,
+      "seconds": 0.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citations_correct": true
+    },
+    {
+      "id": "q15",
+      "question": "When is the Level 2 slab pour scheduled?",
+      "answer": "The Level 2 slab pour is scheduled for 2027-01-14, weather permitting. [MIN-OAC-12] Structural steel delivery for Level 2 is planned for 2027-01-20, provided the resubmitted shop drawings are approved by 2027-01-08. [MIN-OAC-12]",
+      "sources": [
+        "MIN-OAC-12"
+      ],
+      "tools_used": [
+        "search_documents"
+      ],
+      "retrieval_hit": true,
+      "seconds": 0.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citations_correct": true
+    },
+    {
+      "id": "q16",
+      "question": "What welding certification does the steel fabricator need?",
+      "answer": "The steel fabricator shall be certified by the Canadian Welding Bureau to CSA W47.1, Division 1 or Division 2. [SPEC-051200] Welding shall conform to CSA W59. [SPEC-051200]",
+      "sources": [
+        "SPEC-051200"
+      ],
+      "tools_used": [
+        "search_documents"
+      ],
+      "retrieval_hit": true,
+      "seconds": 0.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citations_correct": true
+    },
+    {
+      "id": "q17",
+      "question": "What gypsum board is required at the elevator and stair shaft walls?",
+      "answer": "Wall type W5 on drawing A-501 is shown at the elevator and stair shafts with a 2-hour fire-resistance rating, but the gypsum board type and number of layers are not noted. [RFI-008] Arden Vale Architects: Wall type W5 shall have two layers of 16 mm Type X gypsum board on each side of 92 mm steel studs, with joints staggered between layers. [RFI-008]",
+      "sources": [
+        "RFI-008"
+      ],
+      "tools_used": [
+        "search_documents"
+      ],
+      "retrieval_hit": true,
+      "seconds": 0.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citations_correct": true
+    },
+    {
+      "id": "q18",
+      "question": "Draft a response to RFI-005 for the architect to review.",
+      "answer": "DRAFT response to RFI-005 for the design team to confirm.\nQuestion: The door schedule on drawing A-601 assigns hardware set HW-07 to Door 214, Clinic Room 214. Section 08 71 00 lists HW-07 for office doors with a storeroom lockset and no closer, while HW-12 is the set for clinic room doors with a privacy lockset, occupancy indicator and closer. Please confirm which hardware set applies to Door 214. [RFI-005]\nRelevant requirement: - HW-07: Office doors. Hinges, storeroom lockset, wall stop.\n- HW-12: Clinic room doors with privacy requirement. Hinges, privacy lockset with occupancy indicator, closer, kick plate, wall stop.\n- HW-15: Exterior entrance doors. Continuous hinge, electrified exit device, card reader, closer, threshold, weatherstripping. [SPEC-087100]\nRelevant requirement: Mortise locksets, ANSI/BHMA A156.13 Grade 1, with lever trim. Clinic rooms and staff areas use storeroom function. Washrooms use privacy function with an occupancy indicator. [SPEC-087100]",
+      "sources": [
+        "RFI-005",
+        "SPEC-087100"
+      ],
+      "tools_used": [
+        "get_document"
+      ],
+      "retrieval_hit": true,
+      "seconds": 0.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citations_correct": true
+    },
+    {
+      "id": "q19",
+      "question": "What is the total construction budget for the project?",
+      "answer": "Project: Harbourview Community Health Centre. [SPEC-051200] Revision: Issued for Construction, Rev 1. [SPEC-051200]",
+      "sources": [
+        "SPEC-051200"
+      ],
+      "tools_used": [
+        "search_documents"
+      ],
+      "retrieval_hit": null,
+      "seconds": 0.0,
+      "answer_correct": false,
+      "missing_facts": [],
+      "citations_correct": null
+    },
+    {
+      "id": "q20",
+      "question": "What fire-resistance rating is required for the roof assembly?",
+      "answer": "Wall type W5 on drawing A-501 is shown at the elevator and stair shafts with a 2-hour fire-resistance rating, but the gypsum board type and number of layers are not noted. [RFI-008] Hardware on fire-rated doors shall carry the listing label required for the door rating. [SPEC-087100]",
+      "sources": [
+        "RFI-008",
+        "SPEC-087100"
+      ],
+      "tools_used": [
+        "search_documents"
+      ],
+      "retrieval_hit": null,
+      "seconds": 0.0,
+      "answer_correct": false,
+      "missing_facts": [],
+      "citations_correct": null
+    }
+  ]
+}
