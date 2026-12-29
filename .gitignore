@@ -1,0 +1,12 @@
+# Secrets
+.env
+
+# Generated search index (rebuild with: python -m docagent index)
+data/index/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
